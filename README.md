@@ -24,7 +24,9 @@ npm start
 
 example input
 ```text
-[1, 2] [5, 4, 3] [6, 7, 8]
+Array 1 (ascending): [1,2] 
+Array 2 (descending): [5,4,3] 
+Array 3 (ascending): [6,7,8]
 ```
 ผลลัพธ์ที่ได้
 
