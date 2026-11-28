@@ -1,4 +1,4 @@
-function merge(collection_1: number[], collection_2: number[], collection_3: number[]): number[] {
+export function merge(collection_1: number[], collection_2: number[], collection_3: number[]): number[] {
     let i = 0; let j = collection_2.length-1; let k = 0
     const result: number[] = []
     while(i < collection_1.length || j >= 0 || k < collection_3.length) {
@@ -19,5 +19,3 @@ function merge(collection_1: number[], collection_2: number[], collection_3: num
     }
     return result
 }
-
-console.log(merge([0,1],[4,2],[1,3]))

@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "tsc && node dist/merge.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest run"
   },
   "repository": {
     "type": "git",
@@ -23,5 +23,9 @@
   "homepage": "https://github.com/KeamKRUB/merge-3-arrays#readme",
   "dependencies": {
     "typescript": "^7.0.2"
-  }
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
 }
